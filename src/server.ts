@@ -1,15 +1,14 @@
 import http, { IncomingMessage, request, ServerResponse } from "http";
 import https from "https";
+import { roundRobin } from "./lb_algorithms.js";
 
-interface ProxyOptions {
-  target: string;
-}
-
-const proxyServer = (options: ProxyOptions) => {
-  const targetUrl = new URL(options.target);
-  const isHttps = targetUrl.protocol === "https:";
-
+const proxyServer = (options: Record<string, number>) => {
   const requestListener = async (req: IncomingMessage, res: ServerResponse) => {
+    const target = roundRobin(options);
+    const targetUrl = new URL(target);
+    const isHttps = targetUrl.protocol === "https:";
+
+    
     const message = `Received Request from ${req.headers.host}
     ${req.method}/ ${req.httpVersion}
     Host: ${req.headers.host}
@@ -18,11 +17,11 @@ const proxyServer = (options: ProxyOptions) => {
 
     console.log(message);
 
-    const upstreamURL = new URL(req.url || "", options.target);
+    const upstreamURL = new URL(req.url || "", target);
     const headers = { ...req.headers };
-    headers["host"] = targetUrl.host; // fix the host
+    headers["host"] = targetUrl.host;
 
-    // remove the jump headers
+    //TODO: remove the jump headers
 
     const proxyRequest = (isHttps ? https : http).request(
       {
@@ -35,6 +34,7 @@ const proxyServer = (options: ProxyOptions) => {
       (proxyResponse) => {
         console.log("Response gotten from server");
         res.writeHead(proxyResponse.statusCode || 500, proxyResponse.headers);
+
         proxyResponse.pipe(res);
       },
     );
@@ -53,9 +53,12 @@ const proxyServer = (options: ProxyOptions) => {
 
   return requestListener;
 };
-    
+
 const server = http.createServer(
-  proxyServer({ target: "http://localhost:8080" }),
+  proxyServer({
+    "http://localhost:8080": 0,
+    "http://localhost:8081": 0,
+  }),
 );
 
 server.listen(8000, () => {
