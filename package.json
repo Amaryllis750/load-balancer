@@ -1,0 +1,19 @@
+{
+  "name": "lb",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --import=tsx --watch src/server.ts",
+    "be": "node --import=tsx --watch src/be.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^25.7.0",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
