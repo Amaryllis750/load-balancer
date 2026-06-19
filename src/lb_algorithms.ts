@@ -9,5 +9,6 @@ export const roundRobin = (serverData: Record<string, number>) => {
         }
     }
 
+    serverData[minKey] += 1;
     return minKey;
 }

@@ -1,13 +1,9 @@
 import http, { IncomingMessage, ServerResponse } from "http";
 import { logger } from "./utils/logger.js";
+import { generateMessage } from "./utils/message.js";
 
 const requestListener = async (req: IncomingMessage, res: ServerResponse) => {
-  const message = `Server 2
-  Received Request from ${req.headers.host}
-    ${req.method}/ ${req.httpVersion}
-    Host: ${req.headers.host}
-    User-Agent: ${req.headers["user-agent"]}
-    Accept: ${req.headers.accept}\n`;
+  const message = generateMessage(req, 'Server 2');
 
   logger(message, 'server2.txt');
 
