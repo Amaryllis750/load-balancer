@@ -1,0 +1,328 @@
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwarding to http://localhost:8080/ failed
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8080/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
+Received Request from localhost:8000
+    GET/ 1.1
+    Host: localhost:8000
+    User-Agent: curl/7.81.0
+    Accept: */*
+Forwading to http://localhost:8081/ successful with code 200
+
+
