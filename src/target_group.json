@@ -9,9 +9,5 @@
     "healthyThreshold": 2,
     "unhealthyThreshold": 3
   },
-  "targets": [
-    { "id": 1, "ip": "10.0.1.10", "port": 80, "health": "healthy" },
-    { "id": 2, "ip": "10.0.1.11", "port": 80, "health": "healthy" },
-    { "id": 3, "ip": "10.0.1.12", "port": 80, "health": "unhealthy" }
-  ]
+  "targets": []
 }

@@ -1,5 +1,12 @@
 import type { Target, TargetGroup } from "../types/target_group.type.js";
 import { readFileSync, existsSync, writeFileSync } from "fs";
+import { fileURLToPath } from "url";
+import { dirname, join } from "path";
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = dirname(__filename);
+
+const TARGET_GROUP_PATH = join(__dirname, "../target_group.json");
 
 function isTargetGroup(value: unknown): value is TargetGroup {
   if (typeof value !== "object" || value === null) return false;
@@ -52,9 +59,8 @@ function loadTargetGroup(path: string, name: string): TargetGroup {
   return parsed;
 }
 
-function registerTargets(targets: Omit<Target, "health" | "id">[]) {
-  const path = "../target_group.json";
-  const targetGroup = loadTargetGroup(path, "servers-tg");
+export function registerTargets(targets: Omit<Target, "health" | "id">[]) {
+  const targetGroup = loadTargetGroup(TARGET_GROUP_PATH, "servers-tg");
 
   const existingKeys = new Set(
     targetGroup.targets.map((t) => `${t.ip}:${t.port}`),
@@ -74,9 +80,9 @@ function registerTargets(targets: Omit<Target, "health" | "id">[]) {
     health: "healthy",
   }));
 
-  targetGroup.targets.push(...createdTargets);
+  targetGroup.targets = createdTargets;
 
-  writeFileSync(path, JSON.stringify(targetGroup, null, 2), "utf-8");
+  writeFileSync(TARGET_GROUP_PATH, JSON.stringify(targetGroup, null, 2), "utf-8");
 
   return createdTargets;
 }
