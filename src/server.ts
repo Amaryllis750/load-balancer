@@ -14,7 +14,7 @@ const proxyServer = (options: Record<string, number>) => {
     logger(generateMessage(req, 'Load Balancer'), 'lb.txt');   // log message about connection
 
     const proxyRequest = createProxyRequest(req, res, targetUrl); // create a proxy request to the target
-
+    
     req.pipe(proxyRequest);
   };
 

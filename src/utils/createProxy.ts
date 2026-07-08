@@ -1,4 +1,4 @@
-import http, { IncomingMessage, ServerResponse } from "http";
+import http, { type IncomingMessage, ServerResponse } from "http";
 import https from "https";
 import { logger } from "./logger.js";
 
@@ -17,11 +17,11 @@ export const createProxyRequest = (
     {
       hostname: targetUrl.hostname,
       port: targetUrl.port || (isHttps ? 443 : 80),
-      path: upstreamURL.pathname + upstreamURL.searchParams,
+      path: upstreamURL.pathname + `?${upstreamURL.searchParams}`,
       method: req.method,
       headers,
     },
-    (proxyResponse) => {
+    (proxyResponse: IncomingMessage) => {
       console.log("Response gotten from server");
       res.writeHead(proxyResponse.statusCode || 500, proxyResponse.headers);
 
@@ -44,6 +44,20 @@ export const createProxyRequest = (
     logger(failedMessage, "lb.txt");
 
     res.end(JSON.stringify({ error: "Bad Gateway" }));
+  });
+
+  // Client Fails (or Disconnects) while request is being piped to the upstream
+  req.on('close', () => {
+    if(!req.readableEnded){
+      proxyRequest.destroy();
+    }
+  })
+
+  // Client Fails when the response is being sent to the
+  res.on("close", () => {
+    if (!res.writableFinished) {
+      // how do I access the proxyResponse from here
+    }
   });
 
   return proxyRequest;
